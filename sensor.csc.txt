@@ -1,0 +1,9 @@
+// sensor.csc - Codigo usado en la simulacion CupCarbon
+// Escenario: 13 sensores + 1 SINK en Puyo
+// Radio de cobertura: 2000 m, IEEE 802.15.4
+
+loop
+  atread hum
+  send p *
+  delay 200
+  sleep 1000
